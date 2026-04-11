@@ -12,8 +12,8 @@
   --offwhite-dim: rgba(247,244,239,.85);
   --text:         #f7f4ef;
   --text-muted:   rgba(247,244,239,.5);
-  --btn-bg:       rgba(247,244,239,.07);
-  --btn-border:   rgba(247,244,239,.3);
+  --btn-bg: transparent;
+  --btn-border:   rgba(13,35,64,.9);
   --btn-hover:    rgba(247,244,239,.14);
   --shadow:       rgba(5,15,30,.5);
 }
@@ -93,7 +93,7 @@ rgba(247,244,239,.55) 100%
 }
 
 .logo-img {
-  width: min(220px, 55vw);
+  width: min(120px, 32vw);
   height: auto;
   object-fit: contain;
   /* fundo branco da logo fica invisível sobre o fundo escuro */
@@ -102,7 +102,7 @@ rgba(247,244,239,.55) 100%
 /* ---------- título ---------- */
 .titulo-wrap {
   text-align: center;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.8rem;
   animation: fadeUp .8s .2s ease both;
   opacity: 0;
   animation-fill-mode: forwards;
@@ -204,3 +204,4 @@ rgba(247,244,239,.55) 100%
   .btn { font-size: .7rem; padding: .95rem 1.2rem; }
   .nome { font-size: 1.35rem; }
 }
+
