@@ -102,7 +102,7 @@ rgba(247,244,239,.55) 100%
 /* ---------- título ---------- */
 .titulo-wrap {
   text-align: center;
-  margin-bottom: 0.8rem;
+  margin-bottom: 1.5rem;
   animation: fadeUp .8s .2s ease both;
   opacity: 0;
   animation-fill-mode: forwards;
