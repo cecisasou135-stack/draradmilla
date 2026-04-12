@@ -41,7 +41,7 @@ body {
   background-position: center center;
   background-repeat: no-repeat;
   z-index: 0;
-  opacity: 0.60;
+  opacity: 0.50;
 }
 
 /* celular */
@@ -115,6 +115,7 @@ rgba(74, 113, 165, 0.65) 100%
   color: var(--offwhite);
   letter-spacing: .12em;
   margin-bottom: .2rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,.45);
 }
 
 .especialidade {
@@ -125,6 +126,7 @@ rgba(74, 113, 165, 0.65) 100%
   letter-spacing: .35em;
   text-transform: uppercase;
   margin-bottom: 1.2rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,.45);
 }
 
 .divider {
