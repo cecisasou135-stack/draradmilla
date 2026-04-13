@@ -23,7 +23,7 @@ html { scroll-behavior: smooth; }
 
 @font-face {
   font-family: 'The Seasons';
-  src: url('fonts/The_Seasons_Regular.ttf') format('truetype');
+  src: url('fonts/The Seasons Regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
