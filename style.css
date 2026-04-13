@@ -116,7 +116,6 @@ rgba(74, 113, 165, 0.65) 100%
 }
 
 .nome {
-  h1 {
   font-family: 'The Seasons', serif;
   font-size: 1.6rem;
   font-weight: 400;
@@ -213,5 +212,4 @@ rgba(74, 113, 165, 0.65) 100%
 @media (max-width: 400px) {
   .btn { font-size: .7rem; padding: .95rem 1.2rem; }
   .nome { font-size: 1.35rem; }
-}
 }
